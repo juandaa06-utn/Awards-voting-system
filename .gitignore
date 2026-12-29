@@ -1,0 +1,25 @@
+# Datos privados: votantes, votos, links y resultados
+*.db
+*.db-*
+*.csv
+!padron_ejemplo.csv
+*.xls
+*.xlsx
+*.pdf
+*.zip
+[Rr]esultados/
+
+# Claves y configuración del servidor
+.env
+.env.*
+wsgi.py
+*_wsgi.py
+
+# Imagen de fondo propia
+static/fondo.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
